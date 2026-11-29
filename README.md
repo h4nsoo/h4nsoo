@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Concentrate all your thoughts upon the work at hand. The sun's rays do not burn until brought to focus." – Alexander Graham Bell</i>
+<i>"He has no enemies, but is intensely disliked by his friends." – Oscar Wilde</i>
 <!-- QUOTE:END -->
 
 </div>
