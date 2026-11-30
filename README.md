@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"He has no enemies, but is intensely disliked by his friends." – Oscar Wilde</i>
+<i>"Believe you can and you're halfway there." – Theodore Roosevelt</i>
 <!-- QUOTE:END -->
 
 </div>
