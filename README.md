@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Believe you can and you're halfway there." – Theodore Roosevelt</i>
+<i>"A good master leads you to the true master within. Only that master, who is your own higher self, can adequately answer all questions." – Ming-Dao Deng</i>
 <!-- QUOTE:END -->
 
 </div>
