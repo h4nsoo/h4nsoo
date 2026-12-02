@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"A good master leads you to the true master within. Only that master, who is your own higher self, can adequately answer all questions." – Ming-Dao Deng</i>
+<i>"We forge the chains we wear in life." – Charles Dickens</i>
 <!-- QUOTE:END -->
 
 </div>
