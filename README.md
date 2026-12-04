@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"We forge the chains we wear in life." – Charles Dickens</i>
+<i>"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all." – Miguel de Cervantes</i>
 <!-- QUOTE:END -->
 
 </div>
