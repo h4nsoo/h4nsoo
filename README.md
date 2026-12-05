@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"He who loses wealth loses much; he who loses a friend loses more; but he that loses his courage loses all." – Miguel de Cervantes</i>
+<i>"Your very silence shows you agree." – Euripides</i>
 <!-- QUOTE:END -->
 
 </div>
