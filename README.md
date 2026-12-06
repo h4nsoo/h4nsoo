@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Your very silence shows you agree." – Euripides</i>
+<i>"Not all of us can do great things. But we can do small things with great love." – Mother Teresa</i>
 <!-- QUOTE:END -->
 
 </div>
