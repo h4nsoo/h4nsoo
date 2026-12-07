@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Not all of us can do great things. But we can do small things with great love." – Mother Teresa</i>
+<i>"Experience is the name everyone gives to their mistakes." – Oscar Wilde</i>
 <!-- QUOTE:END -->
 
 </div>
