@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Experience is the name everyone gives to their mistakes." – Oscar Wilde</i>
+<i>"Don't let the noise of others' opinions drown out your own inner voice." – Steve Jobs</i>
 <!-- QUOTE:END -->
 
 </div>
