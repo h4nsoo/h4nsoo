@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Don't let the noise of others' opinions drown out your own inner voice." – Steve Jobs</i>
+<i>"A man who cannot tolerate small misfortunes can never accomplish great things." – Chinese Proverb</i>
 <!-- QUOTE:END -->
 
 </div>
