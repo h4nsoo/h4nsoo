@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"A man who cannot tolerate small misfortunes can never accomplish great things." – Chinese Proverb</i>
+<i>"It is hard to fail, but it is worse never to have tried to succeed." – Theodore Roosevelt</i>
 <!-- QUOTE:END -->
 
 </div>
