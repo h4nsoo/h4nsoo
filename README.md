@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"It is hard to fail, but it is worse never to have tried to succeed." – Theodore Roosevelt</i>
+<i>"The only limit to our realization of tomorrow will be our doubts of today." – Colin R. Davis</i>
 <!-- QUOTE:END -->
 
 </div>
