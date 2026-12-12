@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"The only limit to our realization of tomorrow will be our doubts of today." – Colin R. Davis</i>
+<i>"Remember that the best relationship is one in which your love for each other exceeds your need for each other." – Dalai Lama</i>
 <!-- QUOTE:END -->
 
 </div>
