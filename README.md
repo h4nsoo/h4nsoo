@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Remember that the best relationship is one in which your love for each other exceeds your need for each other." – Dalai Lama</i>
+<i>"Nothing can survive without food. Everything we consume acts either to heal us or to poison us." – Thich Nhat Hanh</i>
 <!-- QUOTE:END -->
 
 </div>
