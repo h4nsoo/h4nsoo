@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Nothing can survive without food. Everything we consume acts either to heal us or to poison us." – Thich Nhat Hanh</i>
+<i>"Most people spend more time and energy going around problems than in trying to solve them." – Henry Ford</i>
 <!-- QUOTE:END -->
 
 </div>
