@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Most people spend more time and energy going around problems than in trying to solve them." – Henry Ford</i>
+<i>"Concentrated power has always been the enemy of liberty." – Ronald Reagan</i>
 <!-- QUOTE:END -->
 
 </div>
