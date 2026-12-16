@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Concentrated power has always been the enemy of liberty." – Ronald Reagan</i>
+<i>"Whatever you think the world is withholding from you, you are withholding from the world." – Eckhart Tolle</i>
 <!-- QUOTE:END -->
 
 </div>
