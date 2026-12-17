@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Whatever you think the world is withholding from you, you are withholding from the world." – Eckhart Tolle</i>
+<i>"Life is not meant to be easy my child, but take courage: it can be delightful." – George Bernard Shaw</i>
 <!-- QUOTE:END -->
 
 </div>
