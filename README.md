@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Life is not meant to be easy my child, but take courage: it can be delightful." – George Bernard Shaw</i>
+<i>"Know the rules well, so you can break them effectively." – Dalai Lama</i>
 <!-- QUOTE:END -->
 
 </div>
