@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Know the rules well, so you can break them effectively." – Dalai Lama</i>
+<i>"Success is the sum of small efforts, repeated day in and day out." – Robert Collier</i>
 <!-- QUOTE:END -->
 
 </div>
