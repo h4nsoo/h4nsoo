@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"We will act consistently with our view of who we truly are, whether that view is accurate or not." – Tony Robbins</i>
+<i>"Constantly think about how you could be doing things better." – Elon Musk</i>
 <!-- QUOTE:END -->
 
 </div>
