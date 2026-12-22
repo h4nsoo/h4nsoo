@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Constantly think about how you could be doing things better." – Elon Musk</i>
+<i>"To succeed takes more than the desire to win. It also takes the acceptance that we could fail." – Simon Sinek</i>
 <!-- QUOTE:END -->
 
 </div>
