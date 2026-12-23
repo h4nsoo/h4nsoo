@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"To succeed takes more than the desire to win. It also takes the acceptance that we could fail." – Simon Sinek</i>
+<i>"Even if our home burns down we can rebuild it. But the things that we got for nothing, we can never replace." – Earl Nightingale</i>
 <!-- QUOTE:END -->
 
 </div>
