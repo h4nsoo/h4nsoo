@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Even if our home burns down we can rebuild it. But the things that we got for nothing, we can never replace." – Earl Nightingale</i>
+<i>"Better the cottage where one is merry than the palace where one weeps." – Chinese Proverb</i>
 <!-- QUOTE:END -->
 
 </div>
