@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Better the cottage where one is merry than the palace where one weeps." – Chinese Proverb</i>
+<i>"Correct what you can. Learn from what you can't." – Toni Morrison</i>
 <!-- QUOTE:END -->
 
 </div>
