@@ -81,7 +81,7 @@
 ### Quote of the Day
 
 <!-- QUOTE:START -->
-<i>"Correct what you can. Learn from what you can't." – Toni Morrison</i>
+<i>"Life isn't about finding yourself. Life is about creating yourself." – George Bernard Shaw</i>
 <!-- QUOTE:END -->
 
 </div>
